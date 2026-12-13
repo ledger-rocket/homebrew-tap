@@ -3,8 +3,8 @@ class RocketReview < Formula
 
   desc "Second-opinion code and plan reviews from Codex, Claude Code, or opencode"
   homepage "https://github.com/ledger-rocket/rocket-review"
-  url "https://files.pythonhosted.org/packages/88/29/8c476c4b1f42aee362974466e14d11f73d39cd92b71e673c7144a1ea2725/rocket_review-0.6.0.tar.gz"
-  sha256 "3e26478079ca8ba0d6e90fc506dc0da1601c9e24583bd1b6565a99af42c946f5"
+  url "https://files.pythonhosted.org/packages/f3/42/3608cc1bc8a7a594f50391aa84927e998775cbc2cf89aeaa9a3a5cc45b42/rocket_review-0.8.0.tar.gz"
+  sha256 "c796233974dc09aaf0afeb09d4e2c5d154a8f7f59be751d17d136c3c57ed8901"
   license "Apache-2.0"
 
   depends_on "python@3.14"
